@@ -1,0 +1,14 @@
+workspace_bounds:
+  xmin: 0.10
+  xmax: 0.70
+  ymin: -0.35
+  ymax: 0.35
+  zmin: 0.05
+  zmax: 0.80
+minimum_tcp_height_m: 0.08
+tcp_z_axis_min_dot_base_z: -1.0
+tcp_z_axis_max_dot_base_z: 1.0
+pre_grasp_offset_m: 0.10
+lift_distance_m: 0.08
+retreat_distance_m: 0.10
+maximum_speed_scale: 0.25

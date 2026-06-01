@@ -1,0 +1,6 @@
+robot:
+  backend: aubo
+  ip: 192.168.1.199
+  port: 8899
+  sdk_root: third_party/aubo
+  base_linear_speed_m_s: 0.05

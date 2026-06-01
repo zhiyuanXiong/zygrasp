@@ -1,0 +1,17 @@
+open3d>=0.18
+dash>=2.6
+werkzeug>=3.0
+flask>=3.0
+nbformat>=5.7
+configargparse
+ipywidgets>=8.0.4
+plotly
+transforms3d>=0.4
+trimesh>=4.0
+scipy
+Pillow
+tqdm
+opencv-python
+matplotlib
+scikit-image
+pyrealsense2

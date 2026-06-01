@@ -1,0 +1,40 @@
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Runtime inputs/outputs generated on this machine
+input/
+output/
+
+# Local calibration can contain site-specific robot/camera transforms.
+# Keep examples in docs/config instead of committing onsite transforms.
+calibration/*.npy
+calibration/*.npz
+
+# Licenses, SDK bundles, and model archives should not be pushed to public GitHub.
+lisence/
+license/
+third_party/
+checkpoints/**/*.tar
+checkpoints/**/*.pth
+checkpoints/**/*.pt
+checkpoints/**/*.ckpt
+
+# Build and package artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+temp/

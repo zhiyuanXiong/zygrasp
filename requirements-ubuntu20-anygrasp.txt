@@ -1,0 +1,12 @@
+numpy
+Pillow
+scipy
+tqdm
+open3d
+opencv-python
+matplotlib
+scikit-image
+transforms3d
+trimesh
+pyserial
+pyrealsense2
